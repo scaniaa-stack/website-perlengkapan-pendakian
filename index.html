@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mountain Trip Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>⛰ Mountain Trip Planner</h1>
+        <p>Plan your adventure, prepare your gear, manage your budget.</p>
+    </header>
+
+    <section class="card">
+        <h2>📍 Informasi Pendakian</h2>
+
+        <div class="trip-grid">
+            <input id="mountain" placeholder="Nama gunung">
+            <input id="date" type="date">
+            <input id="duration" placeholder="Durasi pendakian">
+            <input id="companions" type="number" min="1" placeholder="Jumlah pendaki">
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>🎒 Checklist Perlengkapan</h2>
+
+        <div class="form">
+            <input id="itemName" placeholder="Nama barang...">
+
+           <select id="category">
+            <option value="Pakaian">Pakaian</option>
+            <option value="Kesehatan">Kesehatan</option>
+            <option value="Kebersihan">Kebersihan</option>
+            <option value="Bahan Masakan">Bahan Masakan</option>
+            <option value="Alat Masak">Alat Masak</option>
+            <option value="Barang Pribadi">Barang Pribadi</option>
+            <option value="Logistik Pribadi">Logistik Pribadi</option>
+        </select>
+
+            <button id="addItemBtn">+ Tambah</button>
+        </div>
+
+        <p id="progressText">0 dari 0 barang siap</p>
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+
+        <div id="checklist"></div>
+    </section>
+
+    <section class="card">
+        <h2>💰 Perencanaan Keuangan</h2>
+
+        <label for="target">Target budget (Rp)</label>
+        <input id="target" type="number" min="0" placeholder="Contoh: 500000">
+
+        <h3>Daftar Pengeluaran</h3>
+
+        <div class="form">
+            <input id="budgetName" placeholder="Nama barang">
+
+            <select id="budgetCategory">
+                <option value="Keperluan Mendaki">Keperluan Mendaki</option>
+                <option value="Logistik">Logistik</option>
+                <option value="Sewa">Sewa</option>
+            </select>
+
+            <input id="price" type="number" min="0" placeholder="Harga satuan">
+
+            <input id="quantity" type="number" min="1" value="1" placeholder="Jumlah">
+
+            <button id="addBudgetBtn">+ Tambah</button>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Barang</th>
+                        <th>Kategori</th>
+                        <th>Harga</th>
+                        <th>Jumlah</th>
+                        <th>Total</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+
+                <tbody id="budgetList"></tbody>
+            </table>
+        </div>
+
+        <div class="budget-summary">
+            <div class="summary">
+                <small>Keperluan Mendaki</small>
+                <strong id="mountainTotal">Rp0</strong>
+            </div>
+
+            <div class="summary">
+                <small>Logistik</small>
+                <strong id="logisticTotal">Rp0</strong>
+            </div>
+
+            <div class="summary">
+                <small>Sewa</small>
+                <strong id="rentalTotal">Rp0</strong>
+            </div>
+
+            <div class="summary">
+                <small>Total Keseluruhan</small>
+                <strong id="totalView">Rp0</strong>
+            </div>
+
+            <div class="summary">
+                <small>Sisa Budget</small>
+                <strong id="remainingView">Rp0</strong>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        Mountain Trip Planner · Your adventure starts here.
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
